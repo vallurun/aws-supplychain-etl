@@ -1,0 +1,11 @@
+s3:
+  raw_prefix: supply/raw
+  curated_prefix: supply/curated
+redshift:
+  jdbc_url: ${REDSHIFT_JDBC_URL}
+  user: ${REDSHIFT_USER}
+  password: ${REDSHIFT_PASSWORD}
+  schema: public
+  table: shipments
+cdc:
+  keys: ["shipment_id"]
